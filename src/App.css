@@ -1,0 +1,40 @@
+/* src/App.css */
+:root {
+  background-color: #2f3437; /* 노션 다크모드 색상 */
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.card {
+  background: #3f4448;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+button {
+  background-color: #2eaadc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 5px;
+}
+button:hover { background-color: #1c8ebc; }
+button.secondary { background-color: #5a6065; }
+input[type="number"] {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #555;
+  background: #2f3437;
+  color: white;
+  width: 60px;
+}
+.log { color: #4ade80; font-size: 0.9rem; margin-top: 10px;}
